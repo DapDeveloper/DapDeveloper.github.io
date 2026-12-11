@@ -4,9 +4,9 @@ APK files in this folder are served directly by GitHub Pages.
 
 ## Current
 
-- `HikingLife.apk` — HikingLife v1.50.0, signed release (Android 8.0+, ~3 MB)
-  - SHA-256: `d2a9bce556fa3f0f3fb7f4179750d5e88d944b72446440a0a5dbb3ccdf0b907a`
-  - Source asset: HikingLife release `v1.50.0` / `HikingLife-1.50.0.apk`
+- `HikingLife.apk` — HikingLife v1.50.1, signed release (Android 8.0+, ~3 MB)
+  - SHA-256: `0e81f673c7f8d2003fa03ac47382e1c80095285defe2197a5c222dbdd8e03d13`
+  - Source asset: HikingLife release `v1.50.1` / `HikingLife-1.50.1.apk`
   - Signing certificate: `CN=HikingLife Release, O=DapDeveloper, C=IT`
   - Certificate SHA-256: `C7:D0:B3:C3:CE:06:6A:D3:56:6B:5C:62:D2:27:DA:92:9A:D2:3B:57:A2:85:2B:7B:2D:07:8D:4D:FC:96:77:01`
   - This stable filename is replaced on each release, so the QR code and
