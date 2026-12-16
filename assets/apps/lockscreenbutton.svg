@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="Lock Screen Button app icon">
+  <defs>
+    <linearGradient id="lock-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101828"/>
+      <stop offset="1" stop-color="#1D2939"/>
+    </linearGradient>
+    <clipPath id="lock-clip">
+      <rect width="108" height="108" rx="24" ry="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#lock-clip)">
+    <rect width="108" height="108" fill="url(#lock-bg)"/>
+    <circle cx="54" cy="54" r="34" fill="#3A6FF2" opacity="0.18"/>
+    <path d="M42 52 v-10 a12 12 0 0 1 24 0 v10" fill="none" stroke="#7BA4FF" stroke-width="7" stroke-linecap="round"/>
+    <rect x="34" y="50" width="40" height="32" rx="7" fill="#3A6FF2"/>
+    <rect x="34" y="50" width="40" height="10" rx="5" fill="#5B8BFF" opacity="0.55"/>
+    <circle cx="54" cy="64" r="4.5" fill="#101828"/>
+    <rect x="52" y="64" width="4" height="9" rx="2" fill="#101828"/>
+  </g>
+</svg>

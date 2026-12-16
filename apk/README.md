@@ -23,6 +23,14 @@ from it must uninstall once because the signing key changed.
     versions install over it.
   - Stable filename; replaced on each release.
 
+- `LockScreenButton.apk` — Lock Screen Button v1.0.0, signed release (Android 9.0+, ~1.6 MB)
+  - SHA-256: `eee1778c243f2fadc7385d3bbe379a8d8eff0199e6afbb96b7eb44ed6de13a76`
+  - Source: `DapDeveloper/LockScreenButton`, release APK built with
+    `gradlew assembleRelease` and signed with the project release key.
+  - Signing certificate: `CN=Daniel Petrea, OU=DapDeveloper, O=DapDeveloper, C=IT`
+  - Certificate SHA-256: `B3:F8:A9:EC:8A:70:85:CB:A8:B0:20:F2:83:FA:11:AC:99:B1:1F:4E:0A:6F:05:46:3C:13:2F:AA:8B:5E:8D`
+  - Stable filename; replaced on each release.
+
 ## Adding an app
 
 1. Copy the APK here.
