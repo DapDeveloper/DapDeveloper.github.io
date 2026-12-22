@@ -426,7 +426,7 @@
 
 // bikelife-changelog:en:end
       "index.car.desc": "A car navigator with offline OpenStreetMap areas, Android Auto support and turn-by-turn navigation with spoken guidance.",
-      "index.car.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",
+      "index.car.meta": "Version 1.0.0 · Android 10+ · 4 MB · signed release",
       "index.car.download": "Download APK",
       "carlife.tagline": "Offline car maps with Android Auto",
       "carlife.description": "A car navigator built on free OpenStreetMap maps: the map wide, the banner oversized, turn-by-turn routing with spoken guidance, and the same screen on Android Auto. Download a map area once and drive with no network connection at all.",
@@ -440,12 +440,21 @@
       "carlife.changelog.100.title": "First release",
       "carlife.release.note": "This is a signed release, installable outside Google Play and updatable in place by future versions. Verify the SHA-256 checksum above if you want to confirm the file is unchanged.",
 // carlife-release:en:start
-      "carlife.release.1": "<strong>A new app joins the family.</strong> CarLife takes the drive side of HikingLife: the map takes the screen and the banner over it is oversized.",
-      "carlife.release.2": "<strong>Android Auto on board.</strong> The same offline map, place search and navigation on the car screen, without a network.",
-      "carlife.release.3": "<strong>Everything offline.</strong> The same map packs, routing and spoken guidance, with no network.",
-      "carlife.changelog.100.1": "<strong>Welcome.</strong> Offline maps, Android Auto, turn-by-turn navigation and spoken guidance.",
+      "carlife.release.summary": "What's new in 1.0.0",
+      "carlife.release.1": "<strong>A new app joins the family.</strong> CarLife takes the drive side of HikingLife: the map takes the screen, the banner over it is oversized and the map is drawn flat.",
+      "carlife.release.2": "<strong>The tilt of the road in 3D.</strong> The inclinometer card draws the road as a 3D grid under a fixed car mark, with pitch, roll and grade in figures. Press Level car on flat ground once and the level is kept; the same 3D inclinometer and a Level action ride on the Android Auto screen.",
+      "carlife.release.3": "<strong>Android Auto on board.</strong> The same offline map, place search and turn-by-turn navigation on the car screen, without a network connection.",
+      "carlife.release.4": "<strong>Everything offline.</strong> The same free OpenStreetMap map packs, routing and spoken guidance, with no network at all.",
+      "carlife.release.5": "<strong>Night display in the side menu.</strong> The dark high-contrast map preset is one tap away, and the day colors come back when switched off.",
 // carlife-release:en:end
 // carlife-changelog:en:start
+      "carlife.changelog.100.title": "The car app of the family is out",
+      "carlife.changelog.100.1": "<strong>A new app joins the family.</strong> CarLife takes the drive side of HikingLife: the map takes the screen, the banner over it is oversized and the map is drawn flat.",
+      "carlife.changelog.100.2": "<strong>The tilt of the road in 3D.</strong> The inclinometer card draws the road as a 3D grid under a fixed car mark, with pitch, roll and grade in figures. Press Level car on flat ground once and the level is kept; the same 3D inclinometer and a Level action ride on the Android Auto screen.",
+      "carlife.changelog.100.3": "<strong>Android Auto on board.</strong> The same offline map, place search and turn-by-turn navigation on the car screen, without a network connection.",
+      "carlife.changelog.100.4": "<strong>Everything offline.</strong> The same free OpenStreetMap map packs, routing and spoken guidance, with no network at all.",
+      "carlife.changelog.100.5": "<strong>Night display in the side menu.</strong> The dark high-contrast map preset is one tap away, and the day colors come back when switched off.",
+
 // carlife-changelog:en:end
       "index.pizza.desc": "A pizza dough calculator: hydration, ball weight, proofing temperature and time in, flour, water, yeast, sugar and salt in grams out.",
       "index.pizza.meta": "Version 1.0.1 · Android 8.0+ · 5.0 MB · signed release",
@@ -913,7 +922,7 @@
 
 // bikelife-changelog:it:end
       "index.car.desc": "Un navigatore in auto con mappe OpenStreetMap offline, supporto Android Auto e navigazione svolta per svolta con guida vocale.",
-      "index.car.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",
+      "index.car.meta": "Version 1.0.0 · Android 10+ · 4 MB · signed release",
       "index.car.download": "Download APK",
       "carlife.tagline": "Mappe auto offline con Android Auto",
       "carlife.description": "Un navigatore in auto costruito sulle mappe libere di OpenStreetMap: la mappa larga, il banner sovradimensionato, il routing svolta per svolta con guida vocale e la stessa schermata su Android Auto. Scarichi una zona di mappa una volta e guida senza alcuna connessione di rete.",
@@ -927,12 +936,21 @@
       "carlife.changelog.100.title": "Prima versione",
       "carlife.release.note": "Questa è una release firmata, installabile fuori da Google Play e aggiornabile sul posto dalle versioni future. Verifichi il checksum SHA-256 qui sopra se desidera confermare che il file non è cambiato.",
 // carlife-release:it:start
-      "carlife.release.1": "<strong>Una nuova app entra nella famiglia.</strong> CarLife prende il lato auto di HikingLife: la mappa prende lo schermo e il banner sopra è sovradimensionato.",
-      "carlife.release.2": "<strong>Android Auto a bordo.</strong> La stessa mappa offline, la stessa ricerca di luoghi e la stessa navigazione sullo schermo dell’auto, senza rete.",
-      "carlife.release.3": "<strong>Tutto offline.</strong> Gli stessi pacchetti di mappe, lo stesso routing e la stessa guida vocale, senza rete.",
-      "carlife.changelog.100.1": "<strong>Benvenuti.</strong> Mappe offline, Android Auto, navigazione svolta per svolta e guida vocale.",
+      "carlife.release.summary": "Novità nella 1.0.0",
+      "carlife.release.1": "<strong>Una nuova app entra nella famiglia.</strong> CarLife prende il lato auto di HikingLife: la mappa prende lo schermo, il banner sopra è sovradimensionato e la mappa è disegnata in piano.",
+      "carlife.release.2": "<strong>L'inclinazione della strada in 3D.</strong> La card dell'inclinometro disegna la strada come una griglia 3D sotto un segno auto fisso, con beccheggio, rollio e pendenza in cifre. Premi Livella auto su terreno pianeggiante una volta e il livello resta; lo stesso inclinometro 3D e un'azione Livella girano anche sullo schermo di Android Auto.",
+      "carlife.release.3": "<strong>Android Auto a bordo.</strong> La stessa mappa offline, la stessa ricerca di luoghi e la stessa navigazione svolta per svolta sullo schermo dell'auto, senza connessione di rete.",
+      "carlife.release.4": "<strong>Tutto offline.</strong> Gli stessi pacchetti di mappe libere di OpenStreetMap, lo stesso routing e la stessa guida vocale, senza alcuna rete.",
+      "carlife.release.5": "<strong>Visualizzazione notte nel menu laterale.</strong> La mappa scura ad alto contrasto è a un tocco di distanza, e i colori del giorno tornano quando la si spegne.",
 // carlife-release:it:end
 // carlife-changelog:it:start
+      "carlife.changelog.100.title": "L'app in auto della famiglia è arrivata",
+      "carlife.changelog.100.1": "<strong>Una nuova app entra nella famiglia.</strong> CarLife prende il lato auto di HikingLife: la mappa prende lo schermo, il banner sopra è sovradimensionato e la mappa è disegnata in piano.",
+      "carlife.changelog.100.2": "<strong>L'inclinazione della strada in 3D.</strong> La card dell'inclinometro disegna la strada come una griglia 3D sotto un segno auto fisso, con beccheggio, rollio e pendenza in cifre. Premi Livella auto su terreno pianeggiante una volta e il livello resta; lo stesso inclinometro 3D e un'azione Livella girano anche sullo schermo di Android Auto.",
+      "carlife.changelog.100.3": "<strong>Android Auto a bordo.</strong> La stessa mappa offline, la stessa ricerca di luoghi e la stessa navigazione svolta per svolta sullo schermo dell'auto, senza connessione di rete.",
+      "carlife.changelog.100.4": "<strong>Tutto offline.</strong> Gli stessi pacchetti di mappe libere di OpenStreetMap, lo stesso routing e la stessa guida vocale, senza alcuna rete.",
+      "carlife.changelog.100.5": "<strong>Visualizzazione notte nel menu laterale.</strong> La mappa scura ad alto contrasto è a un tocco di distanza, e i colori del giorno tornano quando la si spegne.",
+
 // carlife-changelog:it:end
       "index.pizza.desc": "Un calcolatore per l'impasto della pizza: idratazione, peso del panetto, temperatura e tempo di lievitazione in ingresso; farina, acqua, lievito, zucchero e sale in grammi in uscita.",
       "index.pizza.meta": "Versione 1.0.1 · Android 8.0+ · 5.0 MB · release firmata",
