@@ -431,7 +431,7 @@
 
 // bikelife-changelog:en:end
       "index.car.desc": "A car navigator with offline OpenStreetMap areas, Android Auto support and turn-by-turn navigation with spoken guidance.",
-      "index.car.meta": "Version 1.1.0 · Android 10+ · 4 MB · signed release",
+      "index.car.meta": "Version 1.2.0 · Android 10+ · 4 MB · signed release",
       "index.car.download": "Download APK",
       "carlife.tagline": "Offline car maps with Android Auto",
       "carlife.description": "A car navigator built on free OpenStreetMap maps: the map wide, the banner oversized, turn-by-turn routing with spoken guidance, and the same screen on Android Auto. Download a map area once and drive with no network connection at all.",
@@ -439,17 +439,19 @@
       "car.tag.voice": "Spoken guidance",
       "car.tag.search": "Offline place search",
       "carlife.released.value": "22 Dec 2026",
-      "carlife.download": "Download CarLife 1.1.0",
+      "carlife.download": "Download CarLife 1.2.0",
       "carlife.release.summary": "What’s new in 1.0.0",
       "carlife.changelog.title": "First release",
       "carlife.changelog.100.title": "First release",
       "carlife.release.note": "This is a signed release, installable outside Google Play and updatable in place by future versions. Verify the SHA-256 checksum above if you want to confirm the file is unchanged.",
 // carlife-release:en:start
-      "carlife.release.summary": "What's new in 1.1.0",
-      "carlife.release.1": "Maps: a cold start draws the enabled maps again — the app opens on the map instead of the empty state with the Maps menu, and the enabled area is framed until the launch centring puts the eye on the position.",
-      "carlife.release.2": "App icon: CarLife now has its own launcher icon — a white car climbing a winding road toward a gold navigation pin over the family indigo gradient, replacing the HikingLife mountain-and-hiker mark.",
+      "carlife.release.summary": "What's new in 1.2.0",
+      "carlife.release.1": "Inclinometer: a tap on the card makes it 50% bigger for a glance from the driver's seat, another tap puts it back small; a toast names the size and the choice is kept across launches.",
 // carlife-release:en:end
 // carlife-changelog:en:start
+      "carlife.changelog.120.title": "An inclinometer at the size of the glance",
+      "carlife.changelog.120.1": "Inclinometer: a tap on the card makes it 50% bigger for a glance from the driver's seat, another tap puts it back small; a toast names the size and the choice is kept across launches.",
+
       "carlife.changelog.110.title": "Its own face, and maps that stay",
       "carlife.changelog.110.1": "Maps: a cold start draws the enabled maps again — the app opens on the map instead of the empty state with the Maps menu, and the enabled area is framed until the launch centring puts the eye on the position.",
       "carlife.changelog.110.2": "App icon: CarLife now has its own launcher icon — a white car climbing a winding road toward a gold navigation pin over the family indigo gradient, replacing the HikingLife mountain-and-hiker mark.",
@@ -933,7 +935,7 @@
 
 // bikelife-changelog:it:end
       "index.car.desc": "Un navigatore in auto con mappe OpenStreetMap offline, supporto Android Auto e navigazione svolta per svolta con guida vocale.",
-      "index.car.meta": "Version 1.1.0 · Android 10+ · 4 MB · signed release",
+      "index.car.meta": "Version 1.2.0 · Android 10+ · 4 MB · signed release",
       "index.car.download": "Download APK",
       "carlife.tagline": "Mappe auto offline con Android Auto",
       "carlife.description": "Un navigatore in auto costruito sulle mappe libere di OpenStreetMap: la mappa larga, il banner sovradimensionato, il routing svolta per svolta con guida vocale e la stessa schermata su Android Auto. Scarichi una zona di mappa una volta e guida senza alcuna connessione di rete.",
@@ -941,17 +943,19 @@
       "car.tag.voice": "Guida vocale",
       "car.tag.search": "Ricerca offline di luoghi",
       "carlife.released.value": "22 dic 2026",
-      "carlife.download": "Scarica CarLife 1.1.0",
+      "carlife.download": "Scarica CarLife 1.2.0",
       "carlife.release.summary": "Novità nella 1.0.0",
       "carlife.changelog.title": "Prima versione",
       "carlife.changelog.100.title": "Prima versione",
       "carlife.release.note": "Questa è una release firmata, installabile fuori da Google Play e aggiornabile sul posto dalle versioni future. Verifichi il checksum SHA-256 qui sopra se desidera confermare che il file non è cambiato.",
 // carlife-release:it:start
-      "carlife.release.summary": "Novità nella 1.1.0",
-      "carlife.release.1": "Mappe: un avvio a freddo disegna di nuovo le mappe abilitate — l'app apre sulla mappa invece dello stato vuoto col menu Mappe, e l'area abilitata viene inquadrata finché la centratura sull'avvio non porta l'occhio sulla posizione.",
-      "carlife.release.2": "Icona dell'app: CarLife ora ha la sua icona — un'auto bianca che sale su una strada tortuosa verso un perno dorato di navigazione sul gradiente indaco di famiglia, al posto del simbolo montagna-e-escursionista di HikingLife.",
+      "carlife.release.summary": "Novità nella 1.2.0",
+      "carlife.release.1": "Inclinometro: un tocco sulla scheda lo rende il 50% più grande per un'occhiata dal sedile del guidatore, un altro tocco lo rimette piccolo; un avviso dice la misura e la scelta resta di avvio in avvio.",
 // carlife-release:it:end
 // carlife-changelog:it:start
+      "carlife.changelog.120.title": "Un inclinometro della misura dello sguardo",
+      "carlife.changelog.120.1": "Inclinometro: un tocco sulla scheda lo rende il 50% più grande per un'occhiata dal sedile del guidatore, un altro tocco lo rimette piccolo; un avviso dice la misura e la scelta resta di avvio in avvio.",
+
       "carlife.changelog.110.title": "Un volto suo, e le mappe che restano",
       "carlife.changelog.110.1": "Mappe: un avvio a freddo disegna di nuovo le mappe abilitate — l'app apre sulla mappa invece dello stato vuoto col menu Mappe, e l'area abilitata viene inquadrata finché la centratura sull'avvio non porta l'occhio sulla posizione.",
       "carlife.changelog.110.2": "Icona dell'app: CarLife ora ha la sua icona — un'auto bianca che sale su una strada tortuosa verso un perno dorato di navigazione sul gradiente indaco di famiglia, al posto del simbolo montagna-e-escursionista di HikingLife.",
