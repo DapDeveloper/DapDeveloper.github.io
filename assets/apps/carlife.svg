@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="CarLife app icon">
+  <defs>
+    <linearGradient id="car-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6EE"/>
+      <stop offset="1" stop-color="#F7DFC6"/>
+    </linearGradient>
+    <clipPath id="car-clip">
+      <rect width="108" height="108" rx="24" ry="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#car-clip)">
+    <rect width="108" height="108" fill="url(#car-bg)"/>
+    <path d="M20 68 L26 50 Q28 44 34 44 L74 44 Q80 44 82 50 L88 68 L88 76 Q88 80 84 80 L78 80 Q74 80 74 76 L74 74 L34 74 L34 76 Q34 80 30 80 L24 80 Q20 80 20 76 Z" fill="#C0392B"/>
+    <path d="M32 50 L74 50 L79 64 L29 64 Z" fill="#9EC9E8"/>
+    <circle cx="34" cy="80" r="7" fill="#222" stroke="#555" stroke-width="2"/>
+    <circle cx="74" cy="80" r="7" fill="#222" stroke="#555" stroke-width="2"/>
+    <path d="M20 68 L88 68" stroke="#8E2B20" stroke-width="3"/>
+  </g>
+</svg>
