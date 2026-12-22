@@ -396,7 +396,7 @@
       "changelog.100.2": "Pan, zoom, rotate, and center on GPS.",
       // changelog:en:end
       "index.bike.desc": "A bike navigator with offline OpenStreetMap areas: a big ride dashboard, track recording and turn-by-turn navigation with spoken guidance.",
-      "index.bike.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",
+      "index.bike.meta": "Version 1.0.0 · Android 10+ · 4 MB · signed release",
       "index.bike.download": "Download APK",
       "bikelife.tagline": "GPS bike computer with offline maps",
       "bikelife.description": "A bike navigator built on free OpenStreetMap maps: the dashboard drawn big for the saddle with the map under it, track recording, turn-by-turn routing and spoken guidance. Download a map area once and ride with no network connection at all.",
@@ -409,12 +409,21 @@
       "bikelife.changelog.100.title": "First release",
       "bikelife.release.note": "This is a signed release, installable outside Google Play and updatable in place by future versions. Verify the SHA-256 checksum above if you want to confirm the file is unchanged.",
 // bikelife-release:en:start
-      "bikelife.release.1": "<strong>A new app joins the family.</strong> BikeLife takes the ride side of HikingLife: the dashboard is drawn big for the saddle and the map keeps the rest.",
-      "bikelife.release.2": "<strong>Everything offline.</strong> The same map packs, the same routing and the same spoken guidance, with no network.",
-      "bikelife.release.3": "<strong>Night display in the side menu.</strong> The dark high-contrast map preset is one tap away.",
-      "bikelife.changelog.100.1": "<strong>Welcome.</strong> Offline maps, track recording, turn-by-turn navigation and the ride dashboard.",
+      "bikelife.release.summary": "What's new in 1.0.0",
+      "bikelife.release.1": "<strong>A new app joins the family.</strong> BikeLife takes the ride side of HikingLife: the dashboard is drawn big for the saddle, the map keeps the rest, and the hiker tool column stays away.",
+      "bikelife.release.2": "<strong>The grade of the road, live.</strong> The dashboard shows the slope you are riding as a percent, read from the way gravity falls on the phone. Press the Level bike button while standing on flat ground once, and the level is kept.",
+      "bikelife.release.3": "<strong>Everything offline.</strong> The same free OpenStreetMap map packs, the same turn-by-turn routing, the same spoken guidance and off-track beep, with no network connection at all.",
+      "bikelife.release.4": "<strong>Track recording.</strong> Distance, speed, time, altitude gain and profile in a foreground service, with every ride kept in the Activities list.",
+      "bikelife.release.5": "<strong>Night display in the side menu.</strong> The dark high-contrast map preset is one tap away, and the day colors come back when switched off.",
 // bikelife-release:en:end
 // bikelife-changelog:en:start
+      "bikelife.changelog.100.title": "The bike app of the family is out",
+      "bikelife.changelog.100.1": "<strong>A new app joins the family.</strong> BikeLife takes the ride side of HikingLife: the dashboard is drawn big for the saddle, the map keeps the rest, and the hiker tool column stays away.",
+      "bikelife.changelog.100.2": "<strong>The grade of the road, live.</strong> The dashboard shows the slope you are riding as a percent, read from the way gravity falls on the phone. Press the Level bike button while standing on flat ground once, and the level is kept.",
+      "bikelife.changelog.100.3": "<strong>Everything offline.</strong> The same free OpenStreetMap map packs, the same turn-by-turn routing, the same spoken guidance and off-track beep, with no network connection at all.",
+      "bikelife.changelog.100.4": "<strong>Track recording.</strong> Distance, speed, time, altitude gain and profile in a foreground service, with every ride kept in the Activities list.",
+      "bikelife.changelog.100.5": "<strong>Night display in the side menu.</strong> The dark high-contrast map preset is one tap away, and the day colors come back when switched off.",
+
 // bikelife-changelog:en:end
       "index.car.desc": "A car navigator with offline OpenStreetMap areas, Android Auto support and turn-by-turn navigation with spoken guidance.",
       "index.car.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",
@@ -874,7 +883,7 @@
       "changelog.100.2": "Pan, zoom, rotazione e centratura sul GPS.",
       // changelog:it:end
       "index.bike.desc": "Un navigatore da bici con mappe OpenStreetMap offline: cruscotto grande da sella, registrazione del percorso e navigazione svolta per svolta con guida vocale.",
-      "index.bike.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",
+      "index.bike.meta": "Version 1.0.0 · Android 10+ · 4 MB · signed release",
       "index.bike.download": "Download APK",
       "bikelife.tagline": "Computer da bici con mappe offline",
       "bikelife.description": "Un navigatore da bici costruito sulle mappe libere di OpenStreetMap: il cruscotto disegnato grande per la sella con la mappa sotto, registrazione del percorso, routing svolta per svolta e guida vocale. Scarichi una zona di mappa una volta e pedali senza alcuna connessione di rete.",
@@ -887,12 +896,21 @@
       "bikelife.changelog.100.title": "Prima versione",
       "bikelife.release.note": "Questa è una release firmata, installabile fuori da Google Play e aggiornabile sul posto dalle versioni future. Verifichi il checksum SHA-256 qui sopra se desidera confermare che il file non è cambiato.",
 // bikelife-release:it:start
-      "bikelife.release.1": "<strong>Una nuova app entra nella famiglia.</strong> BikeLife prende il lato bici di HikingLife: il cruscotto è disegnato grande per la sella e la mappa tiene il resto.",
-      "bikelife.release.2": "<strong>Tutto offline.</strong> Gli stessi pacchetti di mappe, lo stesso routing e la stessa guida vocale, senza rete.",
-      "bikelife.release.3": "<strong>Visualizzazione notte nel menu laterale.</strong> La mappa scura ad alto contrasto è a un tocco di distanza.",
-      "bikelife.changelog.100.1": "<strong>Benvenuti.</strong> Mappe offline, registrazione del percorso, navigazione svolta per svolta e cruscotto da bici.",
+      "bikelife.release.summary": "Novità nella 1.0.0",
+      "bikelife.release.1": "<strong>Una nuova app entra nella famiglia.</strong> BikeLife prende il lato bici di HikingLife: il cruscotto è disegnato grande per la sella, la mappa tiene il resto e la colonna strumenti dell'escursionista resta fuori.",
+      "bikelife.release.2": "<strong>La pendenza della strada, dal vivo.</strong> Il cruscotto mostra la salita che stai pedalando in percentuale, letta dal modo in cui la gravità cade sul telefono. premi il pulsante Livella bici restando su terreno pianeggiante una volta, e il livello resta.",
+      "bikelife.release.3": "<strong>Tutto offline.</strong> Gli stessi pacchetti di mappe libere di OpenStreetMap, lo stesso routing svolta per svolta, la stessa guida vocale e lo stesso segnale fuori percorso, senza alcuna connessione di rete.",
+      "bikelife.release.4": "<strong>Registrazione del percorso.</strong> Distanza, velocità, tempo, dislivello e profilo in un servizio in primo piano, con ogni pedalata conservata nell'elenco Attività.",
+      "bikelife.release.5": "<strong>Visualizzazione notte nel menu laterale.</strong> La mappa scura ad alto contrasto è a un tocco di distanza, e i colori del giorno tornano quando la si spegne.",
 // bikelife-release:it:end
 // bikelife-changelog:it:start
+      "bikelife.changelog.100.title": "L'app da bici della famiglia è arrivata",
+      "bikelife.changelog.100.1": "<strong>Una nuova app entra nella famiglia.</strong> BikeLife prende il lato bici di HikingLife: il cruscotto è disegnato grande per la sella, la mappa tiene il resto e la colonna strumenti dell'escursionista resta fuori.",
+      "bikelife.changelog.100.2": "<strong>La pendenza della strada, dal vivo.</strong> Il cruscotto mostra la salita che stai pedalando in percentuale, letta dal modo in cui la gravità cade sul telefono. premi il pulsante Livella bici restando su terreno pianeggiante una volta, e il livello resta.",
+      "bikelife.changelog.100.3": "<strong>Tutto offline.</strong> Gli stessi pacchetti di mappe libere di OpenStreetMap, lo stesso routing svolta per svolta, la stessa guida vocale e lo stesso segnale fuori percorso, senza alcuna connessione di rete.",
+      "bikelife.changelog.100.4": "<strong>Registrazione del percorso.</strong> Distanza, velocità, tempo, dislivello e profilo in un servizio in primo piano, con ogni pedalata conservata nell'elenco Attività.",
+      "bikelife.changelog.100.5": "<strong>Visualizzazione notte nel menu laterale.</strong> La mappa scura ad alto contrasto è a un tocco di distanza, e i colori del giorno tornano quando la si spegne.",
+
 // bikelife-changelog:it:end
       "index.car.desc": "Un navigatore in auto con mappe OpenStreetMap offline, supporto Android Auto e navigazione svolta per svolta con guida vocale.",
       "index.car.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",

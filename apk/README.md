@@ -31,8 +31,8 @@ from it must uninstall once because the signing key changed.
   - Certificate SHA-256: `B3:F8:A9:EC:8A:70:85:CB:A8:B0:20:F2:83:FA:11:AC:99:B1:1F:4E:0A:6F:05:46:3C:13:2F:AA:8B:5E:8D`
   - Stable filename; replaced on each release.
 
-- `BikeLife.apk` — BikeLife v1.0.0, signed release (Android 10+, ~9 MB)
-  - SHA-256: `0000000000000000000000000000000000000000000000000000000000000000`
+- `BikeLife.apk` — BikeLife v1.0.0, signed release (Android 10+, ~4 MB)
+  - SHA-256: `53f2169b0356e72fa3f8d9a19820558a966b4a61aa7b94c105874439a4402883`
   - Source asset: BikeLife release `v1.0.0` / `BikeLife-1.0.0.apk`
   - Signed with the project release key (RSA 4096, v2/v3 schemes), so future
     versions install over it.
