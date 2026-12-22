@@ -219,7 +219,7 @@
         </ul>
 
         <dl class="app-details">
-          <div><dt data-i18n="detail.version">Version</dt><dd>1.1.0</dd></div>
+          <div><dt data-i18n="detail.version">Version</dt><dd>1.2.0</dd></div>
           <div><dt data-i18n="detail.released">Released</dt><dd data-i18n="bikelife.released.value">22 Dec 2026</dd></div>
           <div><dt data-i18n="detail.size">Size</dt><dd id="bikelife-size">4 MB</dd></div>
           <div><dt data-i18n="detail.requires">Requires</dt><dd>Android 10+</dd></div>
@@ -228,16 +228,21 @@
         </dl>
 
         <div class="app-actions">
-          <a class="btn btn-primary" href="apk/BikeLife.apk" download="BikeLife-1.1.0.apk" data-i18n="bikelife.download">Download BikeLife 1.1.0</a>
+          <a class="btn btn-primary" href="apk/BikeLife.apk" download="BikeLife-1.2.0.apk" data-i18n="bikelife.download">Download BikeLife 1.2.0</a>
           <span class="app-file">BikeLife.apk &middot; signed release &middot; <span id="bikelife-file-size">4 MB</span></span>
         </div>
 
         <details class="release-notes">
           <!-- bikelife-release:start -->
-          <summary data-i18n="bikelife.release.summary">What's new in 1.1.0</summary>
+          <summary data-i18n="bikelife.release.summary">What's new in 1.2.0</summary>
           <ul>
-            <li data-i18n="bikelife.release.1" data-i18n-html><strong>A logo of its own.</strong> The launcher icon and the themed icon now show the folded map with the dashed GPS route, the pin and the bike on the ride gradient; the recording and navigation notifications, the side menu and About show it too.</li>
-            <li data-i18n="bikelife.release.2" data-i18n-html><strong>The grade of the road, live.</strong> The dashboard shows the slope you are riding as a percent, read from the way gravity falls on the phone; press the Level bike button once on flat ground and the level is kept.</li>
+            <li data-i18n="bikelife.release.1" data-i18n-html><strong>Readable at a glance.</strong> The dashboard is redrawn for the saddle: distance, time and speed at up to 38 sp, the other stats at 26, and long values shrink instead of wrapping.</li>
+            <li data-i18n="bikelife.release.2" data-i18n-html><strong>ClimbPro.</strong> The map marks the climbs of your recorded track: gradient, distance to the summit and the gain still ahead, in a card that hides itself on the flat.</li>
+            <li data-i18n="bikelife.release.3" data-i18n-html><strong>Water on the map.</strong> One button finds the springs, fountains and drinking water around you, draws them and lists them nearest first.</li>
+            <li data-i18n="bikelife.release.4" data-i18n-html><strong>Emergency card.</strong> Your coordinates in degrees, degrees and minutes or UTM, with altitude and the nearest named place, ready to copy or send by SMS.</li>
+            <li data-i18n="bikelife.release.5" data-i18n-html><strong>FIT export.</strong> Save a recorded track as FIT, with laps for pauses, for Strava, Garmin and every bike computer.</li>
+            <li data-i18n="bikelife.release.6" data-i18n-html><strong>Smoother riding.</strong> The inclinometer animates, auto-pause follows your stops with a sensitivity you choose, turn warnings scale with speed, one tap reroutes when you leave the route, and the rain lock keeps the screen still in bad weather.</li>
+            <li data-i18n="bikelife.release.7" data-i18n-html><strong>The map draws on the first start.</strong> The enabled packs are applied as soon as the view exists, so no more blank map after a restart.</li>
           </ul>
           <!-- bikelife-release:end -->
         </details>
@@ -245,6 +250,18 @@
         <details class="release-notes">
           <summary data-i18n="bikelife.changelog.title">Changelog</summary>
           <!-- bikelife-changelog:start -->
+        <details class="changelog-item" open>
+          <summary><strong>1.2.0</strong> · <span data-i18n="bikelife.changelog.120.title">The map that rides with you</span> <time datetime="2026-12-22">22 Dec 2026</time></summary>
+          <ul>
+            <li data-i18n="bikelife.changelog.120.1" data-i18n-html><strong>Readable at a glance.</strong> The dashboard is redrawn for the saddle: distance, time and speed at up to 38 sp, the other stats at 26, and long values shrink instead of wrapping.</li>
+            <li data-i18n="bikelife.changelog.120.2" data-i18n-html><strong>ClimbPro.</strong> The map marks the climbs of your recorded track: gradient, distance to the summit and the gain still ahead, in a card that hides itself on the flat.</li>
+            <li data-i18n="bikelife.changelog.120.3" data-i18n-html><strong>Water on the map.</strong> One button finds the springs, fountains and drinking water around you, draws them and lists them nearest first.</li>
+            <li data-i18n="bikelife.changelog.120.4" data-i18n-html><strong>Emergency card.</strong> Your coordinates in degrees, degrees and minutes or UTM, with altitude and the nearest named place, ready to copy or send by SMS.</li>
+            <li data-i18n="bikelife.changelog.120.5" data-i18n-html><strong>FIT export.</strong> Save a recorded track as FIT, with laps for pauses, for Strava, Garmin and every bike computer.</li>
+            <li data-i18n="bikelife.changelog.120.6" data-i18n-html><strong>Smoother riding.</strong> The inclinometer animates, auto-pause follows your stops with a sensitivity you choose, turn warnings scale with speed, one tap reroutes when you leave the route, and the rain lock keeps the screen still in bad weather.</li>
+            <li data-i18n="bikelife.changelog.120.7" data-i18n-html><strong>The map draws on the first start.</strong> The enabled packs are applied as soon as the view exists, so no more blank map after a restart.</li>
+          </ul>
+        </details>
         <details class="changelog-item">
           <summary><strong>1.1.0</strong> · <span data-i18n="bikelife.changelog.110.title">BikeLife wears its own logo</span> <time datetime="2026-12-22">22 Dec 2026</time></summary>
           <ul>
@@ -266,7 +283,7 @@
         </details>
 
         <p class="checksum">
-          SHA-256: <code id="bikelife-sha256">804248313b345e5a43da2cb0fd781d47e2502a9e27d11a0c0b9455c70c352602</code>
+          SHA-256: <code id="bikelife-sha256">8e09ede39d55f042a9c1ee2ac39aa4e30a91ca0a8f0644c8431fdfd1c6fdc03e</code>
         </p>
 
         <p class="note" data-i18n="bikelife.release.note">
