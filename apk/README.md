@@ -38,9 +38,9 @@ from it must uninstall once because the signing key changed.
     versions install over it.
   - Stable filename; replaced on each release.
 
-- `CarLife.apk` — CarLife v1.2.0, signed release (Android 10+, ~4 MB)
-  - SHA-256: `801b43b2f3da5ad80e7b0e926ed5b6618ff50eb389effb69669522e7325477ce`
-  - Source asset: CarLife release `v1.2.0` / `CarLife-1.2.0.apk`
+- `CarLife.apk` — CarLife v1.3.0, signed release (Android 10+, ~4 MB)
+  - SHA-256: `19f8509e195c3e1978110aa1d9c539f96166021ce72a44c9fd57c289393981e3`
+  - Source asset: CarLife release `v1.3.0` / `CarLife-1.3.0.apk`
   - Signed with the project release key (RSA 4096, v2/v3 schemes), so future
     versions install over it.
   - Stable filename; replaced on each release.

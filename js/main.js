@@ -431,7 +431,7 @@
 
 // bikelife-changelog:en:end
       "index.car.desc": "A car navigator with offline OpenStreetMap areas, Android Auto support and turn-by-turn navigation with spoken guidance.",
-      "index.car.meta": "Version 1.2.0 · Android 10+ · 4 MB · signed release",
+      "index.car.meta": "Version 1.3.0 · Android 10+ · 4 MB · signed release",
       "index.car.download": "Download APK",
       "carlife.tagline": "Offline car maps with Android Auto",
       "carlife.description": "A car navigator built on free OpenStreetMap maps: the map wide, the banner oversized, turn-by-turn routing with spoken guidance, and the same screen on Android Auto. Download a map area once and drive with no network connection at all.",
@@ -439,16 +439,25 @@
       "car.tag.voice": "Spoken guidance",
       "car.tag.search": "Offline place search",
       "carlife.released.value": "22 Dec 2026",
-      "carlife.download": "Download CarLife 1.2.0",
+      "carlife.download": "Download CarLife 1.3.0",
       "carlife.release.summary": "What’s new in 1.0.0",
       "carlife.changelog.title": "First release",
       "carlife.changelog.100.title": "First release",
       "carlife.release.note": "This is a signed release, installable outside Google Play and updatable in place by future versions. Verify the SHA-256 checksum above if you want to confirm the file is unchanged.",
 // carlife-release:en:start
-      "carlife.release.summary": "What's new in 1.2.0",
-      "carlife.release.1": "Inclinometer: a tap on the card makes it 50% bigger for a glance from the driver's seat, another tap puts it back small; a toast names the size and the choice is kept across launches.",
+      "carlife.release.summary": "What's new in 1.3.0",
+      "carlife.release.1": "<strong>Arrival that reads the road.</strong> Car ETA uses a smoothed driving pace, the route reroutes itself after five seconds off track with a voice cue and a settings switch, and guidance ducks music while it speaks.",
+      "carlife.release.2": "<strong>Driving numbers.</strong> Dashboard, track list and report show stopped time and average moving speed instead of steps and walking estimates.",
+      "carlife.release.3": "<strong>A map that follows the drive.</strong> Auto night follows the sun (Automatic/On/Off), navigation zoom follows speed, the camera survives rotation, and dead reckoning keeps guidance moving for up to a minute through a GPS tunnel.",
+      "carlife.release.4": "<strong>Parked car and safer level.</strong> Save the parked car from the drawer and navigate back to it; inclinometer calibration is refused while the car is moving.",
 // carlife-release:en:end
 // carlife-changelog:en:start
+      "carlife.changelog.130.title": "A calmer drive, day and night",
+      "carlife.changelog.130.1": "<strong>Arrival that reads the road.</strong> Car ETA uses a smoothed driving pace, the route reroutes itself after five seconds off track with a voice cue and a settings switch, and guidance ducks music while it speaks.",
+      "carlife.changelog.130.2": "<strong>Driving numbers.</strong> Dashboard, track list and report show stopped time and average moving speed instead of steps and walking estimates.",
+      "carlife.changelog.130.3": "<strong>A map that follows the drive.</strong> Auto night follows the sun (Automatic/On/Off), navigation zoom follows speed, the camera survives rotation, and dead reckoning keeps guidance moving for up to a minute through a GPS tunnel.",
+      "carlife.changelog.130.4": "<strong>Parked car and safer level.</strong> Save the parked car from the drawer and navigate back to it; inclinometer calibration is refused while the car is moving.",
+
       "carlife.changelog.120.title": "An inclinometer at the size of the glance",
       "carlife.changelog.120.1": "Inclinometer: a tap on the card makes it 50% bigger for a glance from the driver's seat, another tap puts it back small; a toast names the size and the choice is kept across launches.",
 
@@ -935,7 +944,7 @@
 
 // bikelife-changelog:it:end
       "index.car.desc": "Un navigatore in auto con mappe OpenStreetMap offline, supporto Android Auto e navigazione svolta per svolta con guida vocale.",
-      "index.car.meta": "Version 1.2.0 · Android 10+ · 4 MB · signed release",
+      "index.car.meta": "Version 1.3.0 · Android 10+ · 4 MB · signed release",
       "index.car.download": "Download APK",
       "carlife.tagline": "Mappe auto offline con Android Auto",
       "carlife.description": "Un navigatore in auto costruito sulle mappe libere di OpenStreetMap: la mappa larga, il banner sovradimensionato, il routing svolta per svolta con guida vocale e la stessa schermata su Android Auto. Scarichi una zona di mappa una volta e guida senza alcuna connessione di rete.",
@@ -943,16 +952,25 @@
       "car.tag.voice": "Guida vocale",
       "car.tag.search": "Ricerca offline di luoghi",
       "carlife.released.value": "22 dic 2026",
-      "carlife.download": "Scarica CarLife 1.2.0",
+      "carlife.download": "Scarica CarLife 1.3.0",
       "carlife.release.summary": "Novità nella 1.0.0",
       "carlife.changelog.title": "Prima versione",
       "carlife.changelog.100.title": "Prima versione",
       "carlife.release.note": "Questa è una release firmata, installabile fuori da Google Play e aggiornabile sul posto dalle versioni future. Verifichi il checksum SHA-256 qui sopra se desidera confermare che il file non è cambiato.",
 // carlife-release:it:start
-      "carlife.release.summary": "Novità nella 1.2.0",
-      "carlife.release.1": "Inclinometro: un tocco sulla scheda lo rende il 50% più grande per un'occhiata dal sedile del guidatore, un altro tocco lo rimette piccolo; un avviso dice la misura e la scelta resta di avvio in avvio.",
+      "carlife.release.summary": "Novità nella 1.3.0",
+      "carlife.release.1": "<strong>Arrivo che legge la strada.</strong> L’ETA in auto usa un passo di guida smorzato, il percorso si ricalcola da solo dopo cinque secondi fuori traccia con un avviso vocale e un interruttore, e la guida abbassa la musica mentre parla.",
+      "carlife.release.2": "<strong>Numeri da guida.</strong> Cruscotto, elenco tracce e report mostrano tempo fermo e velocità media in movimento al posto di passi e stime da cammino.",
+      "carlife.release.3": "<strong>Una mappa che segue la guida.</strong> La notte automatica segue il sole (Automatica/Attiva/Disattivata), lo zoom in navigazione segue la velocità, la camera sopravvive alla rotazione e il dead reckoning tiene viva la guida fino a un minuto in galleria.",
+      "carlife.release.4": "<strong>Auto parcheggiata e livello più sicuro.</strong> Salva l’auto dal menu e tornaci con la navigazione; la calibrazione dell’inclinometro è rifiutata mentre l’auto è in movimento.",
 // carlife-release:it:end
 // carlife-changelog:it:start
+      "carlife.changelog.130.title": "Una guida più serena, di giorno e di notte",
+      "carlife.changelog.130.1": "<strong>Arrivo che legge la strada.</strong> L’ETA in auto usa un passo di guida smorzato, il percorso si ricalcola da solo dopo cinque secondi fuori traccia con un avviso vocale e un interruttore, e la guida abbassa la musica mentre parla.",
+      "carlife.changelog.130.2": "<strong>Numeri da guida.</strong> Cruscotto, elenco tracce e report mostrano tempo fermo e velocità media in movimento al posto di passi e stime da cammino.",
+      "carlife.changelog.130.3": "<strong>Una mappa che segue la guida.</strong> La notte automatica segue il sole (Automatica/Attiva/Disattivata), lo zoom in navigazione segue la velocità, la camera sopravvive alla rotazione e il dead reckoning tiene viva la guida fino a un minuto in galleria.",
+      "carlife.changelog.130.4": "<strong>Auto parcheggiata e livello più sicuro.</strong> Salva l’auto dal menu e tornaci con la navigazione; la calibrazione dell’inclinometro è rifiutata mentre l’auto è in movimento.",
+
       "carlife.changelog.120.title": "Un inclinometro della misura dello sguardo",
       "carlife.changelog.120.1": "Inclinometro: un tocco sulla scheda lo rende il 50% più grande per un'occhiata dal sedile del guidatore, un altro tocco lo rimette piccolo; un avviso dice la misura e la scelta resta di avvio in avvio.",
 
