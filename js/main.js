@@ -414,6 +414,8 @@
       "bikelife.release.3": "<strong>Night display in the side menu.</strong> The dark high-contrast map preset is one tap away.",
       "bikelife.changelog.100.1": "<strong>Welcome.</strong> Offline maps, track recording, turn-by-turn navigation and the ride dashboard.",
 // bikelife-release:en:end
+// bikelife-changelog:en:start
+// bikelife-changelog:en:end
       "index.car.desc": "A car navigator with offline OpenStreetMap areas, Android Auto support and turn-by-turn navigation with spoken guidance.",
       "index.car.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",
       "index.car.download": "Download APK",
@@ -434,6 +436,8 @@
       "carlife.release.3": "<strong>Everything offline.</strong> The same map packs, routing and spoken guidance, with no network.",
       "carlife.changelog.100.1": "<strong>Welcome.</strong> Offline maps, Android Auto, turn-by-turn navigation and spoken guidance.",
 // carlife-release:en:end
+// carlife-changelog:en:start
+// carlife-changelog:en:end
       "index.pizza.desc": "A pizza dough calculator: hydration, ball weight, proofing temperature and time in, flour, water, yeast, sugar and salt in grams out.",
       "index.pizza.meta": "Version 1.0.1 · Android 8.0+ · 5.0 MB · signed release",
       "perfectpizza.tagline": "Pizza dough calculator",
@@ -888,6 +892,8 @@
       "bikelife.release.3": "<strong>Visualizzazione notte nel menu laterale.</strong> La mappa scura ad alto contrasto è a un tocco di distanza.",
       "bikelife.changelog.100.1": "<strong>Benvenuti.</strong> Mappe offline, registrazione del percorso, navigazione svolta per svolta e cruscotto da bici.",
 // bikelife-release:it:end
+// bikelife-changelog:it:start
+// bikelife-changelog:it:end
       "index.car.desc": "Un navigatore in auto con mappe OpenStreetMap offline, supporto Android Auto e navigazione svolta per svolta con guida vocale.",
       "index.car.meta": "Version 1.0.0 · Android 10+ · 9 MB · signed release",
       "index.car.download": "Download APK",
@@ -908,6 +914,8 @@
       "carlife.release.3": "<strong>Tutto offline.</strong> Gli stessi pacchetti di mappe, lo stesso routing e la stessa guida vocale, senza rete.",
       "carlife.changelog.100.1": "<strong>Benvenuti.</strong> Mappe offline, Android Auto, navigazione svolta per svolta e guida vocale.",
 // carlife-release:it:end
+// carlife-changelog:it:start
+// carlife-changelog:it:end
       "index.pizza.desc": "Un calcolatore per l'impasto della pizza: idratazione, peso del panetto, temperatura e tempo di lievitazione in ingresso; farina, acqua, lievito, zucchero e sale in grammi in uscita.",
       "index.pizza.meta": "Versione 1.0.1 · Android 8.0+ · 5.0 MB · release firmata",
       "perfectpizza.tagline": "Calcolatore per l'impasto della pizza",
